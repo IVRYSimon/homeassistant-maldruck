@@ -1,6 +1,9 @@
 # MalDruck — Home Assistant Integration
 
-Custom component for [MalDruck](https://github.com/simonsti/coloring-printer) — the self-hosted coloring page printer for kids.
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![GitHub Release](https://img.shields.io/github/release/IVRYSimon/homeassistant-maldruck.svg)](https://github.com/IVRYSimon/homeassistant-maldruck/releases)
+
+Custom component for [MalDruck](https://github.com/IVRYSimon/coloring-printer) — the self-hosted coloring page printer for kids.
 
 ## Features
 
@@ -14,13 +17,13 @@ Custom component for [MalDruck](https://github.com/simonsti/coloring-printer) �
 ### HACS (recommended)
 
 1. Open HACS → Integrations → ⋮ → Custom repositories
-2. Add `https://github.com/simonsti/homeassistant-maldruck` as **Integration**
+2. Add `https://github.com/IVRYSimon/homeassistant-maldruck` as **Integration**
 3. Find "MalDruck" in HACS and install
 4. Restart Home Assistant
 
 ### Manual
 
-1. Copy `custom_components/maldruck/` to your HA `config/custom_components/` folder
+1. Copy `custom_components/maldruck/` into your HA `config/custom_components/` folder
 2. Restart Home Assistant
 
 ## Setup
