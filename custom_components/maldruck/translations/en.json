@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to MalDruck",
+        "description": "Enter the URL and API token of your MalDruck server.",
+        "data": {
+          "url": "Server URL",
+          "api_token": "API Token"
+        },
+        "data_description": {
+          "url": "e.g. http://10.0.9.94 or http://maldruck.local",
+          "api_token": "Value of API_TOKEN in your docker-compose.yml"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect. Check the URL and make sure MalDruck is running.",
+      "invalid_auth": "Invalid API token.",
+      "unknown": "Unexpected error. Check the HA logs."
+    },
+    "abort": {
+      "already_configured": "This MalDruck server is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "prints_today": { "name": "Prints Today" },
+      "total_pages":  { "name": "Total Pages" },
+      "total_prints": { "name": "Total Prints" },
+      "last_printed": { "name": "Last Printed" },
+      "printer_status": { "name": "Printer Status" }
+    },
+    "button": {
+      "print_random": { "name": "Print Random" }
+    },
+    "number": {
+      "daily_limit": { "name": "Daily Limit" }
+    }
+  }
+}

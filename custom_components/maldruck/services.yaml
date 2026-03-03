@@ -1,0 +1,44 @@
+print_random:
+  name: Print Random
+  description: Print a random coloring page.
+  fields:
+    entry_id:
+      name: Entry ID
+      description: "Optional: target a specific MalDruck instance by entry ID."
+      required: false
+      selector:
+        text: {}
+
+print_category:
+  name: Print Category
+  description: Print a random coloring page from a specific category.
+  fields:
+    category:
+      name: Category
+      description: "Category name (e.g. Tiere, Pferde, Prinzessin)."
+      required: true
+      selector:
+        text: {}
+    entry_id:
+      name: Entry ID
+      description: "Optional: target a specific MalDruck instance."
+      required: false
+      selector:
+        text: {}
+
+print_page:
+  name: Print Page
+  description: Print a specific coloring page by its ID.
+  fields:
+    page_id:
+      name: Page ID
+      description: "Page ID from the MalDruck API or gallery URL."
+      required: true
+      selector:
+        text: {}
+    entry_id:
+      name: Entry ID
+      description: "Optional: target a specific MalDruck instance."
+      required: false
+      selector:
+        text: {}

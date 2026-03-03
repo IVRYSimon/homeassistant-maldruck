@@ -1,0 +1,11 @@
+{
+  "domain": "maldruck",
+  "name": "MalDruck",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/simonsti/homeassistant-maldruck",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/simonsti/homeassistant-maldruck/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

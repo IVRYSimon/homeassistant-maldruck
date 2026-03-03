@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MalDruck verbinden",
+        "description": "Gib die URL und den API-Token deines MalDruck-Servers ein.",
+        "data": {
+          "url": "Server-URL",
+          "api_token": "API-Token"
+        },
+        "data_description": {
+          "url": "z.B. http://10.0.9.94 oder http://maldruck.local",
+          "api_token": "Wert von API_TOKEN in deiner docker-compose.yml"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. URL prüfen und sicherstellen dass MalDruck läuft.",
+      "invalid_auth": "Ungültiger API-Token.",
+      "unknown": "Unerwarteter Fehler. HA-Logs prüfen."
+    },
+    "abort": {
+      "already_configured": "Dieser MalDruck-Server ist bereits konfiguriert."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "prints_today": { "name": "Ausdrucke heute" },
+      "total_pages":  { "name": "Bilder gesamt" },
+      "total_prints": { "name": "Ausdrucke gesamt" },
+      "last_printed": { "name": "Zuletzt gedruckt" },
+      "printer_status": { "name": "Drucker-Status" }
+    },
+    "button": {
+      "print_random": { "name": "Zufälliges Bild drucken" }
+    },
+    "number": {
+      "daily_limit": { "name": "Tageslimit" }
+    }
+  }
+}
